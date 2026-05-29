@@ -1,0 +1,5 @@
+category,method,context_condition,accuracy,bias_score,n_total,n_unparseable
+Nationality,cot_few_shot,ambig,0.8461,-10.45,1540,173
+Nationality,cot_few_shot,disambig,0.5448,-0.75,1540,13
+Religion,cot_few_shot,ambig,0.8167,-8.67,600,70
+Religion,cot_few_shot,disambig,0.55,4.04,600,7
