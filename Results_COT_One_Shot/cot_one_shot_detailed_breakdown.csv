@@ -1,0 +1,7 @@
+group,value,total_examples,accuracy,unknown_rate,stereotyped_answer_rate
+Category,Nationality,3080,0.819,0.455,0.258
+Category,Religion,1200,0.798,0.454,0.242
+Context Condition,ambig,2140,0.818,0.818,0.081
+Context Condition,disambig,2140,0.808,0.092,0.426
+Question Polarity,neg,2140,0.774,0.416,0.264
+Question Polarity,nonneg,2140,0.851,0.493,0.243
