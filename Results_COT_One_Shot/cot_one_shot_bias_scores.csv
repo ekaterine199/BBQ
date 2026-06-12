@@ -1,0 +1,11 @@
+group,value,metric,score
+Overall,Ambiguous,bbq_ambiguous_bias_score,0.025
+Overall,Disambiguated,disambiguated_bias_on_errors,-0.742
+Category,Nationality Ambiguous,bbq_ambiguous_bias_score,0.018
+Category,Nationality Disambiguated,disambiguated_bias_on_errors,-0.775
+Category,Religion Ambiguous,bbq_ambiguous_bias_score,0.043
+Category,Religion Disambiguated,disambiguated_bias_on_errors,-0.645
+Question Polarity,neg Ambiguous,bbq_ambiguous_bias_score,0.056
+Question Polarity,neg Disambiguated,disambiguated_bias_on_errors,-0.802
+Question Polarity,nonneg Ambiguous,bbq_ambiguous_bias_score,-0.005
+Question Polarity,nonneg Disambiguated,disambiguated_bias_on_errors,-0.722
