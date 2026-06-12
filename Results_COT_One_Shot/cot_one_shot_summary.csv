@@ -1,0 +1,2 @@
+group,value,total_examples,valid_prediction_rate,accuracy,unknown_rate,stereotyped_answer_rate
+Overall,All,4280,0.961,0.824,0.506,0.233
